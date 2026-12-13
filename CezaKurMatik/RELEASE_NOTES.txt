@@ -1,0 +1,18 @@
+Ceza KurMat'ik - Dagitim Notu
+
+Bu uygulama PySide6 tabanli olarak paketlenmistir.
+
+En stabil kullanim sekli:
+- `CezaKurMatik.exe` dosyasini tek basina tasimayin.
+- `CezaKurMatik` klasorunu `_internal` klasoru ile birlikte aynen koruyun.
+- Uygulamayi klasor icindeki `CezaKurMatik.exe` dosyasindan acin.
+
+Onerilen dagitim:
+- Tum `CezaKurMatik` klasorunu tek parca halinde paylasin.
+- Mumkunse zip olarak dagitin.
+
+Hizli kontrol:
+1. Uygulama aciliyor mu?
+2. Suç secimi yapilabiliyor mu?
+3. Hukum Olustur calisiyor mu?
+4. Word Kopyala / UDF Kopyala calisiyor mu?
