@@ -16,6 +16,17 @@ Bu uygulama üçüncü taraf yazılım bileşenleri kullanır.
 
 - `LGPL-3.0.txt`
   - Bu dağıtıma eklenmiş GNU Lesser General Public License v3 lisans metnidir.
+- `GPL-3.0.txt`
+  - GNU General Public License v3 lisans metnidir.
+
+## Kaynak Sürümleri
+
+- `CezaKurMatik-LGPL.exe` için derleme ortamında PySide6 ve Shiboken6 6.11.0 kullanılmıştır; EXE içindeki Qt Core sürümü 6.11.0'dır. Başka derlemelerin sürümleri ayrıca doğrulanmalıdır.
+- Qt 6.11.0 resmî kaynak arşivi: https://download.qt.io/archive/qt/6.11/6.11.0/single/
+- PySide6 ve Shiboken6 6.11.0 resmî kaynak arşivi: https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.11.0-src/
+- Dağıtıcı tarafından yayımlanan Qt 6.11.0 kaynak arşivi: https://github.com/cezateknik/cezakurmtk/releases/download/qt-pyside-6.11.0-kaynak/qt-everywhere-src-6.11.0.tar.xz
+- Dağıtıcı tarafından yayımlanan PySide6 ve Shiboken6 6.11.0 kaynak arşivi: https://github.com/cezateknik/cezakurmtk/releases/download/qt-pyside-6.11.0-kaynak/pyside-setup-everywhere-src-6.11.0.tar.xz
+- Bu bağlantılar 6.11.0 sürümleri içindir; başka sürüm içeren dağıtımların kaynakları ayrıca sağlanmalıdır.
 
 ## Çevrim İçi Erişim Bağlantıları
 
