@@ -2782,7 +2782,7 @@ class MainWindow(QMainWindow):
             "QStatusBar { background:#f8fafc; color:#475569; border-top:1px solid #e2e8f0; }"
             "QStatusBar::item { border: none; }"
         )
-        label = QLabel("© 2026 Ceza KurMat'ik. Tüm hakları saklıdır. | İshak Kocatepe (273098)")
+        label = QLabel("© 2026 Ceza KurMat'ik. | İshak Kocatepe (273098)")
         label.setAlignment(Qt.AlignCenter)
         label.setStyleSheet("color:#475569; font-size:12px;")
 
