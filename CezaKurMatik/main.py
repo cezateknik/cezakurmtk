@@ -1325,13 +1325,6 @@ class UpdateHistoryDialog(QDialog):
         text.setHtml(
             f"""
             <h3 style="color:#2563eb;">Ceza KurMat'ik Güncelleme Geçmişi</h3>
-            <h4>v1.7 - 14 Aralık 2026</h4>
-            <ul>
-              <li><b>2313 sayılı Kanuna Muhalefet</b> başlığı altında 23/4, 23/5-1. cümle ve 23/5-2. cümle suçları, ilgili ceza sınırları ve ayrı temel hüküm metinleriyle eklendi.</li>
-              <li>Yeni suçların temel metinleri <b>Hüküm Metinlerini Değiştir</b>, ceza varsayılanları ise <b>Ceza Sürelerini Değiştir</b> bölümüyle uyumlu hale getirildi; 37/1 atfı ve yaş küçüklüğünde fail sıfatı dönüşümü desteklendi.</li>
-              <li><b>Kasten Öldürme</b> teşebbüs metnindeki <b>zarar veya tehlikenin ağırlığı</b> ifadesi <b>zarar ve tehlikenin ağırlığı</b> olarak düzeltildi.</li>
-              <li>Adli para cezasının taksitlendirilmesine ilişkin hüküm metinlerinde <b>hapse çevrilebileceği</b> ifadesi <b>hapse çevrileceği</b> olarak düzeltildi.</li>
-            </ul>
             <h4>v1.6 - 15 Eylül 2026</h4>
             <ul>
               <li>Çoklu hüküm akışında birden fazla sanık için <b>Cezada Mahsup</b> yeniden seçildiğinde metnin <b>Sanıkların</b> öznesiyle kurulması sağlandı; adli süreçteki çocukla birlikte veya birden fazla çocukla kurulan mahsup metinlerinde de çoğul/karma özne dönüşümü güçlendirildi.</li>
